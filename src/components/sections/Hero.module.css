@@ -1,0 +1,164 @@
+.hero {
+  min-height: 100vh;
+  background-image: url("/images/sierras.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding-top: 80px;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, rgba(20, 40, 20, 0.72) 0%, rgba(30, 60, 35, 0.65) 100%);
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 40px 24px 120px;
+  max-width: 760px;
+  width: 100%;
+}
+
+.badge {
+  display: inline-block;
+  border: 1px solid rgba(201, 168, 76, 0.6);
+  color: #c9a84c;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 8px 24px;
+  margin-bottom: 28px;
+  border-radius: 1px;
+}
+
+.title {
+  font-size: clamp(36px, 6vw, 68px);
+  font-weight: normal;
+  color: #fff;
+  line-height: 1.15;
+  margin-bottom: 16px;
+  letter-spacing: -0.01em;
+}
+
+.titleAccent {
+  color: #a8d08a;
+  font-style: italic;
+}
+
+.subtitle {
+  font-size: clamp(14px, 2vw, 16px);
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.8;
+  margin-bottom: 36px;
+  font-style: italic;
+}
+
+.ctas {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btnPrimary {
+  background: #c9a84c;
+  color: #fff;
+  border: none;
+  padding: 15px 32px;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  transition: background 0.3s;
+}
+
+.btnPrimary:hover {
+  background: #b8943d;
+}
+
+.btnOutline {
+  background: transparent;
+  color: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 15px 32px;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  transition: border-color 0.3s, color 0.3s;
+}
+
+.btnOutline:hover {
+  border-color: #c9a84c;
+  color: #c9a84c;
+}
+
+.stats {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  z-index: 2;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+.stat {
+  flex: 1;
+  max-width: 200px;
+  text-align: center;
+  padding: 20px 16px;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stat:last-child {
+  border-right: none;
+}
+
+.statNum {
+  display: block;
+  font-size: 26px;
+  color: #c9a84c;
+  font-weight: normal;
+  margin-bottom: 4px;
+}
+
+.statLabel {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.5);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+  .content {
+    padding: 32px 20px 100px;
+  }
+  .stats {
+    gap: 0;
+  }
+  .stat {
+    padding: 14px 8px;
+  }
+  .statNum {
+    font-size: 20px;
+  }
+  .statLabel {
+    font-size: 9px;
+  }
+  .badge {
+    font-size: 9px;
+    padding: 6px 14px;
+  }
+}

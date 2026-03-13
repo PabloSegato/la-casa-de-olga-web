@@ -1,0 +1,232 @@
+.section {
+  background: #1e1a0e;
+  padding: 80px 5%;
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 64px;
+}
+
+/* Info column */
+.intro {
+  font-size: 15px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.6);
+  font-style: italic;
+  margin-bottom: 36px;
+}
+
+.contactItem {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+  align-items: flex-start;
+}
+
+.contactIcon {
+  font-size: 20px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.contactLabel {
+  font-size: 11px;
+  color: #c9a84c;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.contactVal {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.trustBadge {
+  margin-top: 36px;
+  padding: 20px 24px;
+  background: rgba(201, 168, 76, 0.08);
+  border: 1px solid rgba(201, 168, 76, 0.25);
+  border-radius: 4px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.8;
+}
+
+.trustBadge strong {
+  color: #c9a84c;
+}
+
+/* Form */
+.form {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  border-radius: 4px;
+  padding: 36px 32px;
+}
+
+.formTitle {
+  color: #f0ead8;
+  font-weight: normal;
+  font-size: 18px;
+  margin-bottom: 24px;
+  letter-spacing: 0.03em;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.row3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+.label {
+  font-size: 11px;
+  color: #c9a84c;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.input,
+.textarea,
+.select {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(180, 150, 80, 0.3);
+  padding: 12px 14px;
+  color: rgba(255, 255, 255, 0.88);
+  border-radius: 2px;
+  transition: border-color 0.3s, background 0.3s;
+}
+
+.input:focus,
+.textarea:focus,
+.select:focus {
+  border-color: #c9a84c;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+  font-style: italic;
+}
+
+.select option {
+  background: #2c2416;
+  color: #fff;
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.submit {
+  width: 100%;
+  background: #c9a84c;
+  color: #fff;
+  border: none;
+  padding: 15px;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  margin-top: 8px;
+  transition: background 0.3s;
+}
+
+.submit:hover {
+  background: #b8943d;
+}
+
+.submitNote {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.3);
+  text-align: center;
+  margin-top: 12px;
+  font-style: italic;
+}
+
+/* Success state */
+.success {
+  text-align: center;
+  padding: 60px 32px;
+  background: rgba(201, 168, 76, 0.08);
+  border: 1px solid rgba(201, 168, 76, 0.3);
+  border-radius: 4px;
+}
+
+.successIcon {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.successTitle {
+  color: #c9a84c;
+  font-weight: normal;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.successText {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  line-height: 1.9;
+  font-style: italic;
+  margin-bottom: 28px;
+}
+
+.resetBtn {
+  background: #c9a84c;
+  color: #fff;
+  border: none;
+  padding: 13px 32px;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  transition: background 0.3s;
+}
+
+.resetBtn:hover {
+  background: #b8943d;
+}
+
+@media (max-width: 960px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
+@media (max-width: 600px) {
+  .section {
+    padding: 60px 5%;
+  }
+  .form {
+    padding: 24px 18px;
+  }
+  .row,
+  .row3 {
+    grid-template-columns: 1fr;
+  }
+}

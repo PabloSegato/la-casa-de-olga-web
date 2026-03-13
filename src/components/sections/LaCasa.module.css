@@ -1,0 +1,113 @@
+.section {
+  background: #faf8f3;
+  padding: 80px 5%;
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.text p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #5a4a2a;
+  font-style: italic;
+  margin-bottom: 16px;
+}
+
+.stats {
+  display: flex;
+  gap: 32px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  text-align: center;
+}
+
+.statNum {
+  display: block;
+  font-size: 24px;
+  color: #c9a84c;
+  font-weight: normal;
+}
+
+.statLabel {
+  font-size: 10px;
+  color: #8a7050;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.amenitiesGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.amenityItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: rgba(201, 168, 76, 0.06);
+  border-radius: 4px;
+  border: 1px solid rgba(201, 168, 76, 0.15);
+}
+
+.amenityIcon {
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.amenityLabel {
+  font-size: 13px;
+  color: #4a3820;
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: rgba(201, 168, 76, 0.06);
+  border-radius: 20px;
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  font-size: 13px;
+  color: #4a3820;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .section {
+    padding: 60px 5%;
+  }
+  .amenitiesGrid {
+    grid-template-columns: 1fr;
+  }
+  .stats {
+    gap: 20px;
+  }
+}

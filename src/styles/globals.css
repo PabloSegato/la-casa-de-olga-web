@@ -1,0 +1,57 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: "Georgia", "Times New Roman", serif;
+  background: #faf8f3;
+  color: #2c2416;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+::selection {
+  background: rgba(201, 168, 76, 0.25);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button {
+  cursor: pointer;
+  font-family: "Georgia", serif;
+}
+
+input,
+textarea,
+select {
+  font-family: "Georgia", serif;
+  font-size: 14px;
+  width: 100%;
+  outline: none;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.fade-up-1 { animation: fadeUp 0.8s ease 0.1s forwards; opacity: 0; }
+.fade-up-2 { animation: fadeUp 0.8s ease 0.3s forwards; opacity: 0; }
+.fade-up-3 { animation: fadeUp 0.8s ease 0.5s forwards; opacity: 0; }
+.fade-up-4 { animation: fadeUp 0.8s ease 0.7s forwards; opacity: 0; }
