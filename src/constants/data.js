@@ -23,8 +23,14 @@ export const AMENITIES = [
   { icon: "🅿️", label: "Estacionamiento privado" },
   { icon: "🔥", label: "Parrilla cubierta" },
   { icon: "📺", label: "Smart TV" },
-  { icon: "🏊", label: "Piscina propia" },
+  { icon: "🏊", label: "Piscina privada" },
   { icon: "🌲", label: "Jardín privado" },
+    { icon: "❄️", label: "Aire acondicionado y ventilador de techo en cada habitación" },
+      { icon: "🌡️", label: "Calefaccion disponible en cada sector de la casa" },  { icon:"✨", label: "Servicio de ropa blanca" },
+
+
+    
+
   
 ];
 
@@ -35,11 +41,12 @@ export const REVIEWS = [
 ];
 
 export const FAQS = [
-  { q: "¿Cuántas personas puede alojar la casa?",  a: "La casa tiene capacidad para hasta 6 personas cómodamente, con 2 dormitorios y sofá cama en el living." },
-  { q: "¿Cuál es el check-in y check-out?",         a: "El check-in es a partir de las 14:00 hs y el check-out hasta las 11:00 hs. Podemos coordinar horarios especiales según disponibilidad." },
+  { q: "¿Cuántas personas puede alojar la casa?",   a: "La casa tiene capacidad para hasta 6 personas cómodamente, con 2 dormitorios y sofá cama en el living." },
+  { q: "¿Cuál es el check-in y check-out?",         a: "El check-in es a partir de las 14:00 hs y el check-out hasta las 10:00 hs. Podemos coordinar horarios especiales según disponibilidad." },
   { q: "¿Cómo funciona la reserva?",                a: "Nos contactás por WhatsApp o el formulario, acordamos fechas y condiciones, y te enviamos todos los detalles para confirmar. El proceso es 100% personalizado." },
   { q: "¿Qué pasa si necesito cancelar?",           a: "Tenemos una política flexible. Ante cancelaciones con más de 15 días de anticipación, devolvemos el 100% del depósito. Coordinamos caso a caso." },
-  { q: "¿Hay mínimo de noches?",                    a: "Sí, el mínimo es de 2 noches en temporada baja y 3 noches en temporada alta (enero, febrero, Semana Santa y julio)." },
+  { q: "¿Hay mínimo de noches?",                    a: "Estancia mínima: 3 noches" },
+  { q: "¿Dónde está ubicada la casa?",              a:" A pasos del Casino Flamingo, la zona gastronómica y comercial más nueva de la ciudad. Todo lo que necesitás, a menos de 10 minutos caminando."} 
 ];
 
 export const CONTACT_INFO = [
