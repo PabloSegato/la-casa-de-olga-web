@@ -11,8 +11,6 @@ export function Contacto() {
     <div id="contacto" className={styles.section}>
       <Section>
         <div className={styles.inner}>
-
-          {/* Info column */}
           <div>
             <SectionHeader
               label="Contacto & reservas"
@@ -20,8 +18,9 @@ export function Contacto() {
               light
             />
             <p className={styles.intro}>
-              Cada reserva es un proceso personalizado. Nos contactás, nos contás
-              qué necesitás y te asesoramos para que tu visita a Merlo sea perfecta.
+              Cada reserva es un proceso personalizado. Nos contactás, nos
+              contás qué necesitás y te asesoramos para que tu visita a Merlo
+              sea perfecta.
             </p>
 
             {CONTACT_INFO.map((item) => (
@@ -35,20 +34,22 @@ export function Contacto() {
             ))}
 
             <div className={styles.trustBadge}>
-              🔒 <strong>Reserva segura:</strong> Trabajamos con confirmación personal.
-              Sin intermediarios, sin plataformas. Directo con la dueña.
+              🔒 <strong>Reserva segura:</strong> Trabajamos con confirmación
+              personal. Sin intermediarios, sin plataformas. Directo con la
+              dueña.
             </div>
           </div>
 
-          {/* Form column */}
           <div>
             {sent ? (
               <div className={styles.success}>
                 <span className={styles.successIcon}>✉️</span>
-                <h3 className={styles.successTitle}>¡Gracias por tu consulta!</h3>
+                <h3 className={styles.successTitle}>
+                  ¡Gracias por tu consulta!
+                </h3>
                 <p className={styles.successText}>
-                  Te redirigimos a WhatsApp para continuar la conversación.
-                  Olga te responde en menos de 24 horas.
+                  Te redirigimos a WhatsApp para continuar la conversación. Olga
+                  te responde en menos de 24 horas.
                 </p>
                 <button className={styles.resetBtn} onClick={reset}>
                   Nueva consulta
@@ -61,33 +62,73 @@ export function Contacto() {
                 <div className={styles.row}>
                   <div>
                     <label className={styles.label}>Nombre *</label>
-                    <input className={styles.input} name="nombre" value={form.nombre} onChange={handleChange} placeholder="Tu nombre completo" required />
+                    <input
+                      className={styles.input}
+                      name="nombre"
+                      value={form.nombre}
+                      onChange={handleChange}
+                      placeholder="Tu nombre completo"
+                      required
+                    />
                   </div>
                   <div>
                     <label className={styles.label}>Teléfono *</label>
-                    <input className={styles.input} name="telefono" value={form.telefono} onChange={handleChange} placeholder="+54 9 ..." required />
+                    <input
+                      className={styles.input}
+                      name="telefono"
+                      value={form.telefono}
+                      onChange={handleChange}
+                      placeholder="+54 9 ..."
+                      required
+                    />
                   </div>
                 </div>
 
                 <div className={styles.field}>
                   <label className={styles.label}>Email</label>
-                  <input className={styles.input} name="email" type="email" value={form.email} onChange={handleChange} placeholder="tu@email.com" />
+                  <input
+                    className={styles.input}
+                    name="email"
+                    type="email"
+                    value={form.email}
+                    onChange={handleChange}
+                    placeholder="tu@email.com"
+                  />
                 </div>
 
                 <div className={styles.row3}>
                   <div>
                     <label className={styles.label}>Check-in</label>
-                    <input className={styles.input} name="checkin" type="date" value={form.checkin} onChange={handleChange} />
+                    <input
+                      className={styles.input}
+                      name="checkin"
+                      type="date"
+                      value={form.checkin}
+                      onChange={handleChange}
+                    />
                   </div>
                   <div>
                     <label className={styles.label}>Check-out</label>
-                    <input className={styles.input} name="checkout" type="date" value={form.checkout} onChange={handleChange} />
+                    <input
+                      className={styles.input}
+                      name="checkout"
+                      type="date"
+                      value={form.checkout}
+                      onChange={handleChange}
+                    />
                   </div>
                   <div>
                     <label className={styles.label}>Personas</label>
-                    <select className={styles.select} name="personas" value={form.personas} onChange={handleChange}>
-                      {["1","2","3","4","5","6"].map((n) => (
-                        <option key={n} value={n}>{n} {n === "1" ? "persona" : "personas"}</option>
+                    <select
+                      className={styles.select}
+                      name="personas"
+                      value={form.personas}
+                      onChange={handleChange}
+                    >
+                      {["1", "2", "3", "4", "5", "6"].map((n) => (
+                        <option key={n} value={n}>
+                          {n} {n === "1" ? "persona" : "personas"}
+                        </option>
                       ))}
                     </select>
                   </div>

@@ -17,13 +17,13 @@ export function useContactForm() {
     const msg = [
       "Hola! Me interesa hacer una reserva:",
       "",
-      `👤 Nombre: ${form.nombre}`,
-      `📧 Email: ${form.email}`,
-      `📱 Teléfono: ${form.telefono}`,
-      `📅 Check-in: ${form.checkin}`,
-      `📅 Check-out: ${form.checkout}`,
-      `👥 Personas: ${form.personas}`,
-      `💬 Mensaje: ${form.mensaje}`,
+      ` Nombre: ${form.nombre}`,
+      ` Email: ${form.email}`,
+      ` Teléfono: ${form.telefono}`,
+      ` Check-in: ${form.checkin}`,
+      ` Check-out: ${form.checkout}`,
+      ` Personas: ${form.personas}`,
+      ` Mensaje: ${form.mensaje}`,
     ].join("\n");
     window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank");
     setSent(true);

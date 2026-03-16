@@ -17,16 +17,16 @@ export const PHOTOS = [
 ];
 
 export const AMENITIES = [
-  { icon: "🌡️", label: "Aire acondicionado" },
-  { icon: "🔥", label: "Calefacción" },
+
+  
   { icon: "📶", label: "WiFi de alta velocidad" },
   { icon: "🅿️", label: "Estacionamiento privado" },
-  { icon: "🔥", label: "Parrilla cubierta" },
   { icon: "📺", label: "Smart TV" },
   { icon: "🏊", label: "Piscina privada" },
   { icon: "🌲", label: "Jardín privado" },
-    { icon: "❄️", label: "Aire acondicionado y ventilador de techo en cada habitación" },
-      { icon: "🌡️", label: "Calefaccion disponible en cada sector de la casa" },  { icon:"✨", label: "Servicio de ropa blanca" },
+  { icon: "❄️", label: "Aire acondicionado y ventilador de techo en cada habitación" },
+  { icon: "🌡️", label: "Calefaccion disponible en cada sector de la casa" },  
+  { icon:"✨", label: "Servicio de ropa blanca" },
 
 
     
